@@ -21,6 +21,6 @@ Author: Yide Fang
 
 - [Homework 9: Containerized File Service on GKE](CS528-HW9/README.md) — Deploy the HW4 Python server on GKE, verify HTTP responses with 300 VM client requests, and match country denials with reporter output. [Report](CS528-HW9/report/CS528_HW9_Report.pdf) · [Source directory](CS528-HW9/).
 
-- [Homework 10: Terraform Deployment and Two-Zone Failover](CS528-HW10/README.md) — Provision three VMs, a regional load balancer, Cloud SQL and Pub/Sub with Terraform, verify 26 functional requests and measure a 53.92-second VM failover. [Report](CS528-HW10/report/CS528_HW10_Report.pdf) · [Source directory](CS528-HW10/).
+- [Homework 10: Terraform Deployment and Two-Zone Failover](CS528-HW10/README.md) — Provision three VMs, a regional load balancer, Cloud SQL and Pub/Sub with Terraform, verify 26 functional requests and measure a 53.92-second VM failover. [7-page report](CS528-HW10/report/CS528_HW10_Report.pdf) · [Source directory](CS528-HW10/).
 
 HW1 contains a screenshot-based Cloud Console report. The HW2-HW10 READMEs describe implementation, dependencies, configuration, and tests. The HW2 and HW3 folders include their PDF reports. The HW4-HW10 folders include their PDF reports and reviewed experiment evidence.

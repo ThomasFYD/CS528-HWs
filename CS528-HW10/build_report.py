@@ -71,7 +71,8 @@ def footer(c,doc):
 add("CS528 Homework 10","title")
 add("Terraform Deployment and Two-Zone Failover","head")
 add("<b>Yide Fang</b> | Boston University | December 7, 2026")
-add(f'<link href="{BASE_URL}"><u>github.com/ThomasFYD/CS528-HWs/tree/main/CS528-HW10</u></link>')
+add('Code: <link href="https://github.com/ThomasFYD/CS528-HWs">https://github.com/ThomasFYD/CS528-HWs</link><br/>'
+    'Directory: <b>CS528-HW10</b>')
 sub("1. Deployment and measured results")
 add("Two Compute Engine VMs served HW2 files from Cloud Storage through a regional external passthrough Network Load Balancer. Each backend recorded application requests in the same Cloud SQL database. A third VM in zone A ran the instructor client and the forbidden-country Pub/Sub listener.")
 table(["Component","Configuration used in this run"],[

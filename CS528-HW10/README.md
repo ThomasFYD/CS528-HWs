@@ -2,7 +2,7 @@
 
 Author: Yide Fang | Boston University
 
-[PDF report](report/CS528_HW10_Report.pdf) · [Experiment evidence](report/evidence/)
+[7-page PDF report](report/CS528_HW10_Report.pdf) · [Experiment evidence](report/evidence/)
 
 ## Architecture
 
