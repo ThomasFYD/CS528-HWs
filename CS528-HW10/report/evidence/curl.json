@@ -1,0 +1,231 @@
+[
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Canada' -X GET http://35.223.44.58:8080/data/0.html",
+    "method": "GET",
+    "path": "/data/0.html",
+    "country": "Canada",
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:25 GMT",
+      "Content-Type: text/html",
+      "Content-Length: 97586",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-a",
+      ""
+    ],
+    "status": 200,
+    "bytes": 97586,
+    "sha256": "c3be7cacaad7e54bac9e5050419002b0545418e31094933b4239813e2a6f2b88"
+  },
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Canada' -X POST -H 'Content-Type: application/json' -d '{\"filename\":\"data/0.html\"}' http://35.223.44.58:8080/",
+    "method": "POST",
+    "path": "/",
+    "country": "Canada",
+    "response_headers": [
+      "HTTP/1.1 200 OK",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:25 GMT",
+      "Content-Type: text/html",
+      "Content-Length: 97586",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-a",
+      ""
+    ],
+    "status": 200,
+    "bytes": 97586,
+    "sha256": "c3be7cacaad7e54bac9e5050419002b0545418e31094933b4239813e2a6f2b88"
+  },
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Canada' -X GET http://35.223.44.58:8080/data/hw10-missing.html",
+    "method": "GET",
+    "path": "/data/hw10-missing.html",
+    "country": "Canada",
+    "response_headers": [
+      "HTTP/1.1 404 Not Found",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:25 GMT",
+      "Content-Type: text/plain; charset=utf-8",
+      "Content-Length: 16",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-c",
+      ""
+    ],
+    "status": 404,
+    "bytes": 16,
+    "sha256": "8a482f2271a42c5f54c96e816a84340a6f2357a5b81f927d07d00788f5140a41",
+    "body": "File not found.\n"
+  },
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Canada' -X PUT http://35.223.44.58:8080/data/0.html",
+    "method": "PUT",
+    "path": "/data/0.html",
+    "country": "Canada",
+    "response_headers": [
+      "HTTP/1.1 501 Not Implemented",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:25 GMT",
+      "Content-Type: text/plain; charset=utf-8",
+      "Content-Length: 29",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-a",
+      ""
+    ],
+    "status": 501,
+    "bytes": 29,
+    "sha256": "00022a2f93b8970f921a2fd0419ac11838a28fbdb839e0f90f0541a56df531e2",
+    "body": "HTTP method not implemented.\n"
+  },
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Canada' -X DELETE http://35.223.44.58:8080/data/0.html",
+    "method": "DELETE",
+    "path": "/data/0.html",
+    "country": "Canada",
+    "response_headers": [
+      "HTTP/1.1 501 Not Implemented",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:25 GMT",
+      "Content-Type: text/plain; charset=utf-8",
+      "Content-Length: 29",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-a",
+      ""
+    ],
+    "status": 501,
+    "bytes": 29,
+    "sha256": "00022a2f93b8970f921a2fd0419ac11838a28fbdb839e0f90f0541a56df531e2",
+    "body": "HTTP method not implemented.\n"
+  },
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Canada' --head http://35.223.44.58:8080/data/0.html",
+    "method": "HEAD",
+    "path": "/data/0.html",
+    "country": "Canada",
+    "response_headers": [
+      "HTTP/1.1 501 Not Implemented",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:25 GMT",
+      "Content-Type: text/plain; charset=utf-8",
+      "Content-Length: 29",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-c",
+      ""
+    ],
+    "status": 501,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "body": ""
+  },
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Canada' -X CONNECT --request-target 35.223.44.58:8080 http://35.223.44.58:8080/data/0.html",
+    "method": "CONNECT",
+    "path": "/data/0.html",
+    "country": "Canada",
+    "response_headers": [
+      "HTTP/1.1 501 Not Implemented",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:25 GMT",
+      "Content-Type: text/plain; charset=utf-8",
+      "Content-Length: 29",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-a",
+      ""
+    ],
+    "status": 501,
+    "bytes": 29,
+    "sha256": "00022a2f93b8970f921a2fd0419ac11838a28fbdb839e0f90f0541a56df531e2",
+    "body": "HTTP method not implemented.\n"
+  },
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Canada' -X OPTIONS http://35.223.44.58:8080/data/0.html",
+    "method": "OPTIONS",
+    "path": "/data/0.html",
+    "country": "Canada",
+    "response_headers": [
+      "HTTP/1.1 501 Not Implemented",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:26 GMT",
+      "Content-Type: text/plain; charset=utf-8",
+      "Content-Length: 29",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-a",
+      ""
+    ],
+    "status": 501,
+    "bytes": 29,
+    "sha256": "00022a2f93b8970f921a2fd0419ac11838a28fbdb839e0f90f0541a56df531e2",
+    "body": "HTTP method not implemented.\n"
+  },
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Canada' -X TRACE http://35.223.44.58:8080/data/0.html",
+    "method": "TRACE",
+    "path": "/data/0.html",
+    "country": "Canada",
+    "response_headers": [
+      "HTTP/1.1 501 Not Implemented",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:26 GMT",
+      "Content-Type: text/plain; charset=utf-8",
+      "Content-Length: 29",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-c",
+      ""
+    ],
+    "status": 501,
+    "bytes": 29,
+    "sha256": "00022a2f93b8970f921a2fd0419ac11838a28fbdb839e0f90f0541a56df531e2",
+    "body": "HTTP method not implemented.\n"
+  },
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Canada' -X PATCH http://35.223.44.58:8080/data/0.html",
+    "method": "PATCH",
+    "path": "/data/0.html",
+    "country": "Canada",
+    "response_headers": [
+      "HTTP/1.1 501 Not Implemented",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:26 GMT",
+      "Content-Type: text/plain; charset=utf-8",
+      "Content-Length: 29",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-c",
+      ""
+    ],
+    "status": 501,
+    "bytes": 29,
+    "sha256": "00022a2f93b8970f921a2fd0419ac11838a28fbdb839e0f90f0541a56df531e2",
+    "body": "HTTP method not implemented.\n"
+  },
+  {
+    "command": "curl -sS --max-time 15 -H 'Connection: close' -H 'X-client-IP: 192.0.2.10' -H 'X-gender: Female' -H 'X-age: 26-35' -H 'X-income: 50k-75k' -H 'X-time: 2026-12-07 17:28:00' -H 'X-country: Iran' -X GET http://35.223.44.58:8080/data/0.html",
+    "method": "GET",
+    "path": "/data/0.html",
+    "country": "Iran",
+    "response_headers": [
+      "HTTP/1.1 400 Bad Request",
+      "Server: BaseHTTP/0.6 Python/3.12.3",
+      "Date: Tue, 08 Dec 2026 02:48:26 GMT",
+      "Content-Type: text/plain; charset=utf-8",
+      "Content-Length: 38",
+      "Cache-Control: no-store",
+      "Connection: close",
+      "X-Server-Zone: us-central1-c",
+      ""
+    ],
+    "status": 400,
+    "bytes": 38,
+    "sha256": "f155e6450c546f22ad5168e6ad3e15891dd05466767b52bff41b8579d9cd541b",
+    "body": "Permission denied: request from Iran.\n"
+  }
+]

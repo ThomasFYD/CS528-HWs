@@ -1,0 +1,4 @@
+project = "dazzling-seat-508219-j3"
+source_bucket = "cs528-hw2-yf-2026"
+region = "us-central1"
+zone_suffixes = ["a", "c"]

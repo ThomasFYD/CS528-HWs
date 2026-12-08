@@ -1,0 +1,38 @@
+{
+  "api_start_to_steady_seconds": 53.167,
+  "client_status": {
+    "200": 15
+  },
+  "application_rows": 26,
+  "error_rows": 9,
+  "delivered_denials": 1,
+  "source_sha256": "c3be7cacaad7e54bac9e5050419002b0545418e31094933b4239813e2a6f2b88",
+  "baseline_zones": {
+    "us-central1-a": 5,
+    "us-central1-c": 5
+  },
+  "before": 10,
+  "after": 75,
+  "overlap": 0,
+  "post_stop_errors": {
+    "ConnectionRefusedError": 2,
+    "TimeoutError": 6
+  },
+  "all_probe_errors": {
+    "ConnectionRefusedError": 2,
+    "TimeoutError": 6
+  },
+  "post_stop_zones": {
+    "us-central1-c": 55,
+    "us-central1-a": 12
+  },
+  "survivor": "us-central1-c",
+  "steady_responses": 22,
+  "steady_first_seq": 63,
+  "launch_order_first_steady_seconds": 52.92,
+  "launch_order_steady_responses": 23,
+  "failover_seconds": 53.921,
+  "one_minute_target_met": true,
+  "sql_final_rows": 103,
+  "sql_final_errors": 9
+}

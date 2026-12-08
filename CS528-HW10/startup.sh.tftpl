@@ -1,0 +1,65 @@
+#!/bin/bash
+set -euo pipefail
+# Payload revision: ${code_revision}
+cd /
+install -d /opt/hw10
+cd /opt/hw10
+export DEBIAN_FRONTEND=noninteractive
+apt-get -o Acquire::Retries=5 -o DPkg::Lock::Timeout=300 update -qq
+apt-get -o Acquire::Retries=5 -o DPkg::Lock::Timeout=300 install -y python3-venv curl
+python3 - <<'PY'
+import json, pathlib, time, urllib.request
+files = (["web_server.py","request_data.py","database.py","requirements.txt"]
+         if "${role}" == "web" else ["reporter.py","listener-requirements.txt"])
+for name in files:
+    for attempt in range(16):
+        try:
+            metadata = urllib.request.Request("http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token", headers={"Metadata-Flavor":"Google"})
+            with urllib.request.urlopen(metadata, timeout=10) as stream:
+                token = json.load(stream)["access_token"]
+            request = urllib.request.Request("https://storage.googleapis.com/storage/v1/b/${code_bucket}/o/" + name + "?alt=media",headers={"Authorization":"Bearer " + token})
+            with urllib.request.urlopen(request, timeout=30) as stream:
+                pathlib.Path(name).write_bytes(stream.read())
+            break
+        except OSError:
+            if attempt == 15: raise
+            time.sleep(5)
+PY
+python3 -m venv venv
+if [[ '${role}' == web ]]; then
+  deps=requirements.txt
+  entry=web_server.py
+else
+  deps=listener-requirements.txt
+  entry=reporter.py
+fi
+venv/bin/pip install --disable-pip-version-check --retries 6 -r "$deps"
+venv/bin/pip freeze > installed.txt
+cat > /opt/hw10/service.env <<'ENV'
+PROJECT_ID=${project}
+BUCKET_NAME=${bucket}
+TOPIC_ID=${topic}
+SUBSCRIPTION_ID=${subscription}
+SQL_CONNECTION=${connection}
+SQL_SECRET=${secret}
+LOG_NAME=${log_name}
+ENV
+cat > /etc/systemd/system/hw10-${role}.service <<UNIT
+[Unit]
+Description=CS528 HW10 ${role}
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+[Service]
+DynamicUser=true
+WorkingDirectory=/opt/hw10
+EnvironmentFile=/opt/hw10/service.env
+ExecStart=/opt/hw10/venv/bin/python -u /opt/hw10/$entry
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target
+UNIT
+systemctl daemon-reload
+systemctl enable --now hw10-${role}.service

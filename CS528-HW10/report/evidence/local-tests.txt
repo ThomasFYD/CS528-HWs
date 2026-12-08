@@ -1,0 +1,20 @@
+test_bad_post_is_recorded (test_service.HttpTests.test_bad_post_is_recorded) ... {"severity": "WARNING", "timestamp": "2026-12-08T02:36:50.998405+00:00", "method": "POST", "path": "/", "status": 400, "event": "invalid_payload", "message": "POST requires JSON with a nonempty filename string."}
+ok
+test_error_methods_and_denial (test_service.HttpTests.test_error_methods_and_denial) ... {"severity": "ERROR", "timestamp": "2026-12-08T02:36:51.506335+00:00", "method": "PUT", "path": "/data/0.html", "status": 501, "event": "unsupported_method", "message": "HTTP method not implemented."}
+{"severity": "ERROR", "timestamp": "2026-12-08T02:36:51.508068+00:00", "method": "DELETE", "path": "/data/0.html", "status": 501, "event": "unsupported_method", "message": "HTTP method not implemented."}
+{"severity": "ERROR", "timestamp": "2026-12-08T02:36:51.508965+00:00", "method": "HEAD", "path": "/data/0.html", "status": 501, "event": "unsupported_method", "message": "HTTP method not implemented."}
+{"severity": "ERROR", "timestamp": "2026-12-08T02:36:51.509742+00:00", "method": "CONNECT", "path": "/data/0.html", "status": 501, "event": "unsupported_method", "message": "HTTP method not implemented."}
+{"severity": "ERROR", "timestamp": "2026-12-08T02:36:51.510485+00:00", "method": "OPTIONS", "path": "/data/0.html", "status": 501, "event": "unsupported_method", "message": "HTTP method not implemented."}
+{"severity": "ERROR", "timestamp": "2026-12-08T02:36:51.511198+00:00", "method": "TRACE", "path": "/data/0.html", "status": 501, "event": "unsupported_method", "message": "HTTP method not implemented."}
+{"severity": "ERROR", "timestamp": "2026-12-08T02:36:51.511907+00:00", "method": "PATCH", "path": "/data/0.html", "status": 501, "event": "unsupported_method", "message": "HTTP method not implemented."}
+{"severity": "WARNING", "timestamp": "2026-12-08T02:36:51.512693+00:00", "method": "GET", "path": "/data/absent", "status": 404, "event": "file_not_found", "message": "File not found.", "object_name": "data/absent"}
+{"severity": "CRITICAL", "event_id": "8f938002-e517-4312-8cbf-c8361ee90733", "event": "forbidden_country", "timestamp": "2026-12-08T02:36:51.513527+00:00", "method": "GET", "path": "/data/0.html", "country": "Iran", "country_header": "Iran", "status": 400, "message": "Permission denied: request from Iran."}
+ok
+test_health_bypasses_sql_and_object_read (test_service.HttpTests.test_health_bypasses_sql_and_object_read) ... ok
+test_receipt_metadata (test_service.HttpTests.test_receipt_metadata) ... ok
+test_two_success_routes (test_service.HttpTests.test_two_success_routes) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.551s
+
+OK

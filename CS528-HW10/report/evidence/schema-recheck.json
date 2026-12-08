@@ -1,0 +1,6 @@
+{
+  "concurrent_reinitializations": 2,
+  "request_rows": 26,
+  "error_rows": 9,
+  "all_rows_unchanged": true
+}

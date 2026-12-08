@@ -1,0 +1,152 @@
+{
+  "utc": "2026-12-08T02:49:09.003889+00:00",
+  "project": "dazzling-seat-508219-j3",
+  "prefix": "hw10-0ec4da8d",
+  "inventory": {
+    "vms": [
+      {
+        "name": "hw10-0ec4da8d-listener",
+        "status": "RUNNING",
+        "zone": "https://www.googleapis.com/compute/v1/projects/dazzling-seat-508219-j3/zones/us-central1-a"
+      },
+      {
+        "name": "hw10-0ec4da8d-web-a",
+        "status": "RUNNING",
+        "zone": "https://www.googleapis.com/compute/v1/projects/dazzling-seat-508219-j3/zones/us-central1-a"
+      },
+      {
+        "name": "hw10-0ec4da8d-web-b",
+        "status": "RUNNING",
+        "zone": "https://www.googleapis.com/compute/v1/projects/dazzling-seat-508219-j3/zones/us-central1-c"
+      }
+    ],
+    "disks": [
+      {
+        "name": "hw10-0ec4da8d-listener",
+        "zone": "https://www.googleapis.com/compute/v1/projects/dazzling-seat-508219-j3/zones/us-central1-a"
+      },
+      {
+        "name": "hw10-0ec4da8d-web-a",
+        "zone": "https://www.googleapis.com/compute/v1/projects/dazzling-seat-508219-j3/zones/us-central1-a"
+      },
+      {
+        "name": "hw10-0ec4da8d-web-b",
+        "zone": "https://www.googleapis.com/compute/v1/projects/dazzling-seat-508219-j3/zones/us-central1-c"
+      }
+    ],
+    "ips": [
+      {
+        "address": "34.123.173.39",
+        "name": "hw10-0ec4da8d-client"
+      },
+      {
+        "address": "35.223.44.58",
+        "name": "hw10-0ec4da8d-lb"
+      }
+    ],
+    "forwarding": [
+      {
+        "name": "hw10-0ec4da8d-forward"
+      }
+    ],
+    "backends": [
+      {
+        "name": "hw10-0ec4da8d-backends"
+      }
+    ],
+    "groups": [
+      {
+        "name": "hw10-0ec4da8d-ig-a"
+      },
+      {
+        "name": "hw10-0ec4da8d-ig-b"
+      }
+    ],
+    "health": [
+      {
+        "name": "hw10-0ec4da8d-health"
+      }
+    ],
+    "firewalls": [
+      {
+        "name": "hw10-0ec4da8d-http"
+      },
+      {
+        "name": "hw10-0ec4da8d-iap"
+      }
+    ],
+    "subnets": [
+      {
+        "name": "hw10-0ec4da8d-subnet"
+      }
+    ],
+    "networks": [
+      {
+        "name": "hw10-0ec4da8d-net"
+      }
+    ],
+    "sql": [
+      {
+        "name": "hw10-0ec4da8d-sql",
+        "state": "RUNNABLE"
+      }
+    ],
+    "topics": [
+      {
+        "name": "projects/dazzling-seat-508219-j3/topics/hw10-0ec4da8d-denied"
+      }
+    ],
+    "subscriptions": [
+      {
+        "name": "projects/dazzling-seat-508219-j3/subscriptions/hw10-0ec4da8d-sub"
+      }
+    ],
+    "secrets": [
+      {
+        "name": "projects/402897578975/secrets/hw10-0ec4da8d-db"
+      }
+    ],
+    "buckets": [
+      {
+        "location": "US-CENTRAL1",
+        "name": "dazzling-seat-508219-j3-hw10-0ec4da8d"
+      }
+    ],
+    "identities": [
+      {
+        "email": "hw10-0ec4da8d-listener@dazzling-seat-508219-j3.iam.gserviceaccount.com"
+      },
+      {
+        "email": "hw10-0ec4da8d-web@dazzling-seat-508219-j3.iam.gserviceaccount.com"
+      }
+    ],
+    "project_iam": [
+      {
+        "role": "roles/cloudsql.client",
+        "members": [
+          "serviceAccount:hw10-0ec4da8d-web@dazzling-seat-508219-j3.iam.gserviceaccount.com"
+        ]
+      },
+      {
+        "role": "roles/logging.logWriter",
+        "members": [
+          "serviceAccount:hw10-0ec4da8d-web@dazzling-seat-508219-j3.iam.gserviceaccount.com"
+        ]
+      }
+    ],
+    "source_bucket_iam": [
+      {
+        "role": "roles/storage.objectViewer",
+        "members": [
+          "serviceAccount:hw10-0ec4da8d-web@dazzling-seat-508219-j3.iam.gserviceaccount.com"
+        ]
+      }
+    ]
+  },
+  "hw2_sample": {
+    "generation": "1790385816001327",
+    "md5_hash": "41U1Zt3txmd/WLuF7KDD5g==",
+    "name": "data/0.html",
+    "size": 97586
+  }
+}

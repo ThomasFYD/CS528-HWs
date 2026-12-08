@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-08T02:55:21.425162+00:00",
+  "project": "dazzling-seat-508219-j3",
+  "prefix": "hw10-0ec4da8d",
+  "inventory": {
+    "vms": [],
+    "disks": [],
+    "ips": [],
+    "forwarding": [],
+    "backends": [],
+    "groups": [],
+    "health": [],
+    "firewalls": [],
+    "subnets": [],
+    "networks": [],
+    "sql": [],
+    "topics": [],
+    "subscriptions": [],
+    "secrets": [],
+    "buckets": [],
+    "identities": [],
+    "project_iam": [],
+    "source_bucket_iam": []
+  },
+  "hw2_sample": {
+    "generation": "1790385816001327",
+    "md5_hash": "41U1Zt3txmd/WLuF7KDD5g==",
+    "name": "data/0.html",
+    "size": 97586
+  }
+}

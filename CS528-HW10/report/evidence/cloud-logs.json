@@ -1,0 +1,261 @@
+[
+  {
+    "insertId": "17b9hqqg12f1l8u",
+    "jsonPayload": {
+      "country": "Iran",
+      "country_header": "Iran",
+      "event": "forbidden_country",
+      "event_id": "0edc3e01-6647-472c-8059-035d6655c38c",
+      "message": "Permission denied: request from Iran.",
+      "method": "GET",
+      "path": "/data/0.html",
+      "status": 400,
+      "timestamp": "2026-12-08T02:48:26.452139+00:00"
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:26.485997144Z",
+    "resource": {
+      "labels": {
+        "instance_id": "243907970268319780",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-c"
+      },
+      "type": "gce_instance"
+    },
+    "severity": "CRITICAL",
+    "timestamp": "2026-12-08T02:48:26.485997144Z"
+  },
+  {
+    "insertId": "1o9tsbkf4oif4g",
+    "jsonPayload": {
+      "event": "unsupported_method",
+      "message": "HTTP method not implemented.",
+      "method": "PATCH",
+      "path": "/data/0.html",
+      "status": 501,
+      "timestamp": "2026-12-08T02:48:26.307913+00:00"
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:26.331081196Z",
+    "resource": {
+      "labels": {
+        "instance_id": "243907970268319780",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-c"
+      },
+      "type": "gce_instance"
+    },
+    "severity": "ERROR",
+    "timestamp": "2026-12-08T02:48:26.331081196Z"
+  },
+  {
+    "insertId": "gdnvrnf5dvu6c",
+    "jsonPayload": {
+      "event": "unsupported_method",
+      "message": "HTTP method not implemented.",
+      "method": "TRACE",
+      "path": "/data/0.html",
+      "status": 501,
+      "timestamp": "2026-12-08T02:48:26.179683+00:00"
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:26.201981884Z",
+    "resource": {
+      "labels": {
+        "instance_id": "243907970268319780",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-c"
+      },
+      "type": "gce_instance"
+    },
+    "severity": "ERROR",
+    "timestamp": "2026-12-08T02:48:26.201981884Z"
+  },
+  {
+    "insertId": "17uzjq8f3z9jcu",
+    "jsonPayload": {
+      "event": "unsupported_method",
+      "message": "HTTP method not implemented.",
+      "method": "OPTIONS",
+      "path": "/data/0.html",
+      "status": 501,
+      "timestamp": "2026-12-08T02:48:26.008282+00:00"
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:26.028148732Z",
+    "resource": {
+      "labels": {
+        "instance_id": "6328190909871214628",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-a"
+      },
+      "type": "gce_instance"
+    },
+    "severity": "ERROR",
+    "timestamp": "2026-12-08T02:48:26.028148732Z"
+  },
+  {
+    "insertId": "1sxe5uif5961su",
+    "jsonPayload": {
+      "event": "unsupported_method",
+      "message": "HTTP method not implemented.",
+      "method": "CONNECT",
+      "path": "35.223.44.58:8080",
+      "status": 501,
+      "timestamp": "2026-12-08T02:48:25.889128+00:00"
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:25.911014696Z",
+    "resource": {
+      "labels": {
+        "instance_id": "6328190909871214628",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-a"
+      },
+      "type": "gce_instance"
+    },
+    "severity": "ERROR",
+    "timestamp": "2026-12-08T02:48:25.911014696Z"
+  },
+  {
+    "insertId": "hsgstvf6wbf0g",
+    "jsonPayload": {
+      "event": "unsupported_method",
+      "message": "HTTP method not implemented.",
+      "method": "HEAD",
+      "path": "/data/0.html",
+      "status": 501,
+      "timestamp": "2026-12-08T02:48:25.759825+00:00"
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:25.785934253Z",
+    "resource": {
+      "labels": {
+        "instance_id": "243907970268319780",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-c"
+      },
+      "type": "gce_instance"
+    },
+    "severity": "ERROR",
+    "timestamp": "2026-12-08T02:48:25.785934253Z"
+  },
+  {
+    "insertId": "1qrg2nbf5oizi2",
+    "jsonPayload": {
+      "event": "unsupported_method",
+      "message": "HTTP method not implemented.",
+      "method": "DELETE",
+      "path": "/data/0.html",
+      "status": 501,
+      "timestamp": "2026-12-08T02:48:25.600082+00:00"
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:25.621919443Z",
+    "resource": {
+      "labels": {
+        "instance_id": "6328190909871214628",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-a"
+      },
+      "type": "gce_instance"
+    },
+    "severity": "ERROR",
+    "timestamp": "2026-12-08T02:48:25.621919443Z"
+  },
+  {
+    "insertId": "148vbfuf6t84ys",
+    "jsonPayload": {
+      "event": "unsupported_method",
+      "message": "HTTP method not implemented.",
+      "method": "PUT",
+      "path": "/data/0.html",
+      "status": 501,
+      "timestamp": "2026-12-08T02:48:25.397838+00:00"
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:25.455623071Z",
+    "resource": {
+      "labels": {
+        "instance_id": "6328190909871214628",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-a"
+      },
+      "type": "gce_instance"
+    },
+    "severity": "ERROR",
+    "timestamp": "2026-12-08T02:48:25.455623071Z"
+  },
+  {
+    "insertId": "148vbfuf6t84yr",
+    "jsonPayload": {
+      "logging.googleapis.com/diagnostic": {
+        "instrumentation_source": [
+          {
+            "name": "python",
+            "version": "3.17.0"
+          }
+        ]
+      }
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:25.455623071Z",
+    "resource": {
+      "labels": {
+        "instance_id": "6328190909871214628",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-a"
+      },
+      "type": "gce_instance"
+    },
+    "timestamp": "2026-12-08T02:48:25.455623071Z"
+  },
+  {
+    "insertId": "17aecj2g1264zr4",
+    "jsonPayload": {
+      "event": "file_not_found",
+      "message": "File not found.",
+      "method": "GET",
+      "object_name": "data/hw10-missing.html",
+      "path": "/data/hw10-missing.html",
+      "status": 404,
+      "timestamp": "2026-12-08T02:48:25.277418+00:00"
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:25.324764030Z",
+    "resource": {
+      "labels": {
+        "instance_id": "243907970268319780",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-c"
+      },
+      "type": "gce_instance"
+    },
+    "severity": "WARNING",
+    "timestamp": "2026-12-08T02:48:25.324764030Z"
+  },
+  {
+    "insertId": "17aecj2g1264zr3",
+    "jsonPayload": {
+      "logging.googleapis.com/diagnostic": {
+        "instrumentation_source": [
+          {
+            "name": "python",
+            "version": "3.17.0"
+          }
+        ]
+      }
+    },
+    "logName": "projects/dazzling-seat-508219-j3/logs/hw10-0ec4da8d-web",
+    "receiveTimestamp": "2026-12-08T02:48:25.324764030Z",
+    "resource": {
+      "labels": {
+        "instance_id": "243907970268319780",
+        "project_id": "dazzling-seat-508219-j3",
+        "zone": "projects/402897578975/zones/us-central1-c"
+      },
+      "type": "gce_instance"
+    },
+    "timestamp": "2026-12-08T02:48:25.324764030Z"
+  }
+]

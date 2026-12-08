@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+umask 077
+# The provider uses the active gcloud login. Never echo or save the token.
+GOOGLE_OAUTH_ACCESS_TOKEN=$(gcloud auth print-access-token)
+export GOOGLE_OAUTH_ACCESS_TOKEN
+exec "${TERRAFORM:-terraform}" "$@"

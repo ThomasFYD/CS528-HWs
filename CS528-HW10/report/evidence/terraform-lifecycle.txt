@@ -1,0 +1,18 @@
+plan.txt
+Plan: 40 to add, 0 to change, 0 to destroy.
+
+apply-initial.log
+Error: Error creating RegionBackendService: googleapi: Error 400: Invalid value for field 'resource.backends[0].balancingMode': 'UTILIZATION'. Balancing mode must be CONNECTION for backend service of Network Load Balancer., invalid
+
+resume-plan.txt
+Plan: 2 to add, 0 to change, 0 to destroy.
+
+apply.log
+Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
+
+destroy-plan.txt
+Plan: 0 to add, 0 to change, 40 to destroy.
+
+destroy.log
+Plan: 0 to add, 0 to change, 40 to destroy.
+Destroy complete! Resources: 40 destroyed.

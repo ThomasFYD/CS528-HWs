@@ -1,0 +1,46 @@
+$ ./http-client -d 35.223.44.58 -p 8080 -b /cs528-hw2-yf-2026 -w data -n 15 -i 11999 -r 528 -t 15 -v
+Requesting  /cs528-hw2-yf-2026/data/1380.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-c
+Requesting  /cs528-hw2-yf-2026/data/6434.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-c
+Requesting  /cs528-hw2-yf-2026/data/6844.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-a
+Requesting  /cs528-hw2-yf-2026/data/9616.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-a
+Requesting  /cs528-hw2-yf-2026/data/2220.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-a
+Requesting  /cs528-hw2-yf-2026/data/6515.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-a
+Requesting  /cs528-hw2-yf-2026/data/9938.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-a
+Requesting  /cs528-hw2-yf-2026/data/10786.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-a
+Requesting  /cs528-hw2-yf-2026/data/5496.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-c
+Requesting  /cs528-hw2-yf-2026/data/2563.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-c
+Requesting  /cs528-hw2-yf-2026/data/8492.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-a
+Requesting  /cs528-hw2-yf-2026/data/6249.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-a
+Requesting  /cs528-hw2-yf-2026/data/1712.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-a
+Requesting  /cs528-hw2-yf-2026/data/6308.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-a
+Requesting  /cs528-hw2-yf-2026/data/3473.html  from  35.223.44.58 8080
+200 OK
+X-Server-Zone: us-central1-c
